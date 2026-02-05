@@ -1,0 +1,12 @@
+[debug] [2026-01-29T18:52:44.373Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:44.382Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
+[debug] [2026-01-29T18:52:48.574Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:48.575Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
+[debug] [2026-01-29T18:52:48.673Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:48.674Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
+[debug] [2026-01-29T18:52:48.678Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:48.679Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
+[debug] [2026-01-29T18:52:48.701Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:48.702Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
+[debug] [2026-01-29T18:52:48.706Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-29T18:52:48.706Z] > authorizing via signed-in user (arishasaleem03@gmail.com)
